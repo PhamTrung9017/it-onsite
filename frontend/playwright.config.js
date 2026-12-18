@@ -27,6 +27,7 @@ export default defineConfig({
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 900 } } },
     { name: 'mobile', use: { ...devices['Pixel 7'] }, testMatch: /giao-dien\.spec\.js/ },
+    { name: 'mobile-360', use: { ...devices['Pixel 7'], viewport: { width: 360, height: 740 } }, testMatch: /giao-dien\.spec\.js/ },
   ],
   webServer: external ? undefined : {
     command: backend
