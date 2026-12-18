@@ -68,7 +68,7 @@ Khi phát triển, chạy riêng backend (`backend/README.md`) và frontend (`fr
 
 ## Quản lý công việc
 
-- Mỗi công việc trong bảng phân công là một [Issue](../../issues), tiêu đề bắt đầu bằng mã công việc, ví dụ `[GĐ2-01]`.
+- Công việc được theo dõi bằng [Issue](../../issues), tiêu đề bắt đầu bằng mã công việc, ví dụ `[GĐ2-02]`.
 - Nhãn `GĐ1` … `GĐ6` cho biết giai đoạn; nhãn `TV1`, `TV2`, `TV3` cho biết người thực hiện.
 - Mốc `Giữa kỳ` và `Cuối kỳ` nhóm các công việc theo đợt nộp kết quả.
 - Mỗi Issue có danh sách các bước dạng ô đánh dấu; đánh dấu từng bước khi làm xong, đóng Issue khi đạt đủ tiêu chí hoàn thành.
@@ -94,7 +94,7 @@ git checkout -b feature/gd2-04-dac-ta-uc-khach-hang
 git push -u origin feature/gd2-04-dac-ta-uc-khach-hang
 ```
 
-Sau đó mở Pull Request vào `develop`, ghi `Closes #<số Issue>` trong phần mô tả và nhờ người review ghi trong Issue.
+Sau đó mở Pull Request vào `develop`, ghi `Closes #<số Issue>` trong phần mô tả.
 
 ### Quy ước commit
 
@@ -114,5 +114,5 @@ Ví dụ: `feat: thêm API tạo phiếu yêu cầu (UC04)`
 ### Pull Request
 
 - Chỉ gộp vào `develop` và `main` qua Pull Request, không push trực tiếp.
-- Mỗi Pull Request cần ít nhất 1 thành viên khác review và đồng ý.
+- Pull Request chỉ được gộp khi CI chạy đạt.
 - `develop` được gộp vào `main` ở mỗi mốc nộp kết quả.
