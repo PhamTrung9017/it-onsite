@@ -107,7 +107,7 @@ export function PublicLayout() {
               <Link to={homeOf(user, role)} className="btn btn-primary btn-sm">{user.guestTicket ? `Xem đơn ${user.guestTicket}` : 'Vào trang của tôi'}</Link>
             ) : (
               <>
-                <Link to="/tra-cuu" className="btn btn-ghost btn-sm">Tra cứu đơn</Link>
+                <Link to="/tra-cuu" className="btn btn-ghost btn-sm hide-xs">Tra cứu đơn</Link>
                 <Link to="/dang-nhap" className="btn btn-ghost btn-sm">Đăng nhập</Link>
                 <Link to="/dat-lich" className="btn btn-accent btn-sm">Đặt lịch</Link>
               </>

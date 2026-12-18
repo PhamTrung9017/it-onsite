@@ -29,6 +29,10 @@
   .user-chip .n { display: none; }
   .user-chip { padding: 2px; }
 }
+@media (max-width: 480px) {
+  .topbar-inner { gap: 12px; }
+  .topbar-actions .hide-xs { display: none; }
+}
 
 /* ---------- Thanh điều hướng dưới (điện thoại) ---------- */
 .bottomnav { display: none; }
